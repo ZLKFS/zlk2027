@@ -231,12 +231,12 @@
     ]
    },
    "sv": {
-    "title": "Kvarghorn på Smiltene-vis",
+    "title": "Gifflar med färskost på Smiltene-vis",
     "credit": "Elīna Apsīte, Knivsta",
-    "intro": "Receptet kommer från Elīna Apsīte, som bor i Knivsta i Uppsala län men kommer från Smiltene. Just på kaféerna i Smiltene fanns de här kvarghornen – biezpiena radziņi – som man knappt hittar någon annanstans i Lettland! Elīna experimenterade länge innan hon fick fram den äkta barndomssmaken. Hon gillar allt som innehåller biezpiens, den lettiska kvargen – enligt henne Lettlands riktiga superfood. Som tur är finns numera polsk kvarg på hyllan i hennes lokala ICA-butik. Elīna bjuder svenska vänner och kollegor på kvarghorn och tar med dem som fika till Lettiska skolan i Stockholm; hennes dotter Emma har sålt dem på skolans Mikaelimarknad. Varma horn försvinner alltid blixtsnabbt!",
-    "head": "Ingredienser till cirka 20 horn",
+    "intro": "Receptet kommer från Elīna Apsīte, som bor i Knivsta i Uppland men kommer från Smiltene. Just på kaféerna i Smiltene fanns de här gifflarna – biezpiena radziņi – som man knappt hittar någon annanstans i Lettland! Elīna experimenterade länge innan hon fick fram den äkta barndomssmaken. Hon gillar allt som innehåller biezpiens, den lettiska färskosten – enligt henne Lettlands riktiga superfood. Som tur är finns numera polsk färskost (twaróg) på hyllan i hennes lokala ICA-butik. Elīna bjuder svenska vänner och kollegor på gifflar och tar med dem som fika till Lettiska skolan i Stockholm; hennes dotter Emma har sålt dem på skolans Mikaelimarknad. Varma färskostgifflar försvinner alltid blixtsnabbt!",
+    "head": "Ingredienser till cirka 20 gifflar",
     "ingredients": [
-     "200 g kvarg (biezpiens, gärna polsk twaróg)",
+     "200 g färskost (biezpiens, gärna polsk twaróg)",
      "80 g smör",
      "140 g vetemjöl",
      "1 tsk bakpulver",
@@ -244,18 +244,18 @@
      "40 g socker (kan uteslutas om du bakar till de minsta)"
     ],
     "steps": [
-     "Lägg kvargen och det mjuka smöret i en bunke, mosa och blanda noga med en gaffel till en jämn massa.",
+     "Lägg färskosten och det mjuka smöret i en bunke, mosa och blanda noga med en gaffel till en jämn massa.",
      "Tillsätt mjöl och bakpulver och knåda för hand till en mjuk, jämn deg.",
      "Täck med en handduk och låt degen vila i 10–15 minuter.",
      "Kavla ut degen till cirka 3–5 mm tjocklek och strö över socker jämnt.",
      "Skär degen i trianglar. Enklast är att ta ut en rund kaka och skära den som en pizza. Storleken på trianglarna väljer var och en efter egen smak.",
-     "Forma hornen: rulla varje triangel från den breda sidan mot spetsen så att det blir ett litet horn.",
-     "Vill du ha sötare och knaprigare kakor kan du rulla hornen i socker före gräddningen.",
-     "Lägg hornen på en plåt med bakplåtspapper och grädda i förvärmd ugn på 180 °C i cirka 10–15 minuter, tills de är lätt gyllene.",
+     "Forma gifflarna: rulla varje triangel från den breda sidan mot spetsen så att det blir ett litet horn.",
+     "Vill du ha sötare och knaprigare kakor kan du rulla gifflarna i socker före gräddningen.",
+     "Lägg gifflarna på en plåt med bakplåtspapper och grädda i förvärmd ugn på 180 °C i cirka 10–15 minuter, tills de är lätt gyllene.",
      "Låt kakorna svalna något och njut av dem med te, kaffe eller mjölk."
     ],
     "tips": [
-     "Elīnas tips: Är kvargen mycket grynig kan du pressa den genom en sil eller mixa den innan du gör degen, så blir kakorna mjukare. I trianglarna kan du rulla in små bitar marmelad – den finska marmeladen som säljs på ICA påminner om den lettiska."
+     "Elīnas tips: Är färskosten mycket grynig kan du pressa den genom en sil eller mixa den innan du gör degen, så blir kakorna mjukare. I trianglarna kan du rulla in små bitar marmelad – den finska marmeladen som säljs på ICA påminner om den lettiska."
     ]
    },
    "minutes": 50,
@@ -323,7 +323,7 @@
    "sv": {
     "title": "Lettiska skolans purjolökssoppa",
     "credit": "Valdis Dzelzkalējs, Stockholm",
-    "intro": "Valdis Dzelzkalējs, stockholmare från Ķekava, har anpassat det här receptet ur mejerikooperativet Arlas receptsamling till Lettiska skolan i Stockholm – efter skolans behov och smak. Han säger: ”Purjolökssoppan brukar alla äta – även de som har särskilda krav på maten.”",
+    "intro": "Valdis Dzelzkalējs, stockholmare från Ķekava, har anpassat det här receptet ur mejerikooperativet Arlas receptsamling till Lettiska skolan i Stockholm – efter skolans behov och smak. Han säger: ”Purjolökssoppan brukar alla äta – även de som har petiga med maten.”",
     "head": "Ingredienser till 12 portioner",
     "ingredients": [
      "1,5 kg potatis",
@@ -341,7 +341,7 @@
      "Smält smöret i en stor gryta och fräs purjolöken.",
      "Tillsätt potatis och buljong och koka i cirka 10 minuter, tills potatisen är mjuk.",
      "Mixa allt till en slät soppa med stavmixer.",
-     "Tillsätt kryddor och grädden.",
+     "Tillsätt kryddorna och grädden.",
      "Koka upp."
     ],
     "tips": [
@@ -413,7 +413,7 @@
     ]
    },
    "sv": {
-    "title": "Påskpaska – Birziņas kvargdessert på Māras vis",
+    "title": "Påskpasha – Birziņas färskostdessert på Māras vis",
     "credit": "Māra Krēsliņa, Stockholm",
     "intro": "Māra Krēsliņa är en Stockholmslettiska som växte upp i New York. Hennes recept kommer ur H. Birziņas kokbok från 1936, som Māras syster Zuze en gång kopierade på biblioteket vid Lettiska gymnasiet i Münster. Māra har kompletterat receptet och anpassat det till svenska förhållanden. I hennes familj har rätten alltid kallats paska. Man sätter igång på skärtorsdagen!",
     "head": "Ingredienser till cirka 8 portioner",
@@ -426,7 +426,7 @@
      "50 g hackade nötter (knappt 1 dl)",
      "1 glas (2 ½ dl) vispgrädde",
      "rivet citronskal",
-     "korinter och sukat, så att det inte blir fadd"
+     "korinter och suckat, för att undvika fadd smak"
     ],
     "steps": [
      "§Börja på skärtorsdagen",
@@ -434,12 +434,12 @@
      "Vispa smör, socker och kryddor och blanda ner i massan.",
      "Rör ner äggen ett i taget.",
      "Rör ner de grovhackade nötkärnorna och det rivna citronskalet.",
-     "Vispa grädden och vänd ner den i paskamassan.",
-     "Slå in massan i en ostduk, lägg den i en paskaform och ställ under press, ungefär som en Jāņi-ost. Förvara i kylen till påskdagen.",
-     "Dekorera gärna med russin, bitar av torkad frukt och hackade nötter. Servera som dessert med bärsås."
+     "Vispa grädden och vänd ner den i pashamassan.",
+     "Slå in massan i en ostduk/silduk, lägg den i en pashaform och ställ under press, ungefär som en Jāņi-ost (midsommarost). Förvara i kylen till påskdagen.",
+     "Dekorera gärna med russin, bitar av torkad frukt (suckat) och hackade nötter. Servera som dessert med bärsås."
     ],
     "tips": [
-     "Māra har en särskild paskaform av trä som hålls ihop med träpinnar. Har du ingen kan du klara dig med en ren, oanvänd blomkruka!"
+     "Māra har en särskild pashaform av trä som hålls ihop med träpinnar. Har du ingen kan du klara dig med en ren, oanvänd blomkruka!"
     ]
    },
    "minutes": 60,
@@ -517,9 +517,9 @@
     "tips": []
    },
    "sv": {
-    "title": "Kvargkaka på Kesella med bärsås",
+    "title": "Kvargkaka med bärsås",
     "credit": "Kristīne Dannenberga, Stockholm",
-    "intro": "Receptet skickades in av Kristīne Dannenberga från Stockholm. Så här berättar hon: ”Svenska bullar har alltid känts för söta och feta för mig, så jag blev väldigt glad när jag en gång hittade ett bra grundrecept på en kaka där huvudingrediensen är färskosten Kesella, alltså kvarg. En liknande kaka hade jag dessutom smakat på ett trevligt bageri vid Saltå kvarn. Receptet har jag ändrat lite för att smaken ska bli mer lik den lettiska biezpienmaize. Alla ingredienser finns i vilken matbutik som helst.”",
+    "intro": "Receptet skickades in av Kristīne Dannenberga från Stockholm. Så här berättar hon: ”Svenska bullar har alltid känts för söta och feta för mig, så jag blev väldigt glad när jag en gång hittade ett bra grundrecept på en kaka där huvudingrediensen är färskosten Kesella, alltså kvarg. En liknande kaka hade jag dessutom smakat på ett trevligt bageri vid Saltå kvarn. Receptet har jag ändrat lite för att smaken ska bli mer lik den lettiska biezpienmaize (färskostkaka). Alla ingredienser finns i vilken matbutik som helst.”",
     "head": "Ingredienser till cirka 10 portioner",
     "ingredients": [
      "§Deg",
@@ -634,7 +634,7 @@
    "sv": {
     "title": "Vinetas persiska och judiska sallader – från Ainaži till Sollentuna",
     "credit": "Vineta Kalniņa-Soleimani, Sollentuna",
-    "intro": "Maj – salladernas månad! Ett av våra recept har östeuropeiskt judiskt ursprung, det andra kommer från det persiska köket. För salladsrecepten tackar vi Vineta Kalniņa-Soleimani. Hon kommer från Ainaži och har sedan många år bott i Sollentuna kommun utanför Stockholm.\nI Vinetas kök blir det både de här två salladerna och mycket annat gott!",
+    "intro": "Maj – salladernas månad! Ett av våra recept har östeuropeiskt judiskt ursprung, det andra kommer från det persiska köket. För salladsrecepten tackar vi Vineta Kalniņa-Soleimani. Hon kommer från Ainaži och har sedan många år bott i Sollentuna kommun utanför Stockholm.\nI Vinetas kök vankas det både de här två salladerna och mycket annat gott!",
     "head": "Ingredienser till 6 personer",
     "ingredients": [
      "§Olivsallad",
@@ -737,7 +737,7 @@
    "sv": {
     "title": "Snabb Jāņi-ost från Auči – lettisk midsommarost",
     "credit": "Šarlote Cērps, Stockholm",
-    "intro": "Šarlote Cērps är stockholmare med släktrötter i Kuldīga, Riga och Rūjiena. Hon lärde sig göra Jāņi-ost – den lettiska midsommarosten med kummin – hos en lettisk familj i USA som ordnade midsommarfirande för letterna i trakten. Receptet med 8 liter mjölk fastnade dock aldrig i hennes repertoar. Det här är ett helt nytt recept som Šarlote anpassat från tidningen ”SestDiena” 2026, när hon firade midsommar i Lettland, i Auči i Salgale socken, och alla ostar visade sig vara slutsålda! Šarlotes ost fick också beröm av Lettiska körens sångare i Stockholm, som hon bjöd på ost i oktober. För den här godsaken kan man njuta av året runt!",
+    "intro": "Šarlote Cērps är stockholmare med släktrötter i Kuldīga, Riga och Rūjiena. Hon lärde sig göra Jāņi-ost – den lettiska midsommarosten med kummin – hos en lettisk familj i USA som ordnade midsommarfirande för letterna i trakten. Receptet med 8 liter mjölk tog hon dock aldrig till sig. Det här är ett helt nytt recept som Šarlote anpassat från tidningen ”SestDiena” 2026, när hon firade midsommar i Lettland, i Auči i Salgale socken, och alla ostar visade sig vara slutsålda! Šarlote fick också beröm av Lettiska körens sångare i Stockholm, vilka hon bjöd på ost i oktober. För den här läckerheten kan man njuta av året runt!",
     "head": "Ingredienser till cirka 6 portioner",
     "ingredients": [
      "1 liter mjölk (3 % fett)",
@@ -745,13 +745,13 @@
      "½–1 tsk chiliflakes för hetta, efter smak",
      "2–3 dl crème fraiche eller gräddfil",
      "1 ägg",
-     "1 tsk salt (gärna mer om du gillar det salt)",
+     "1 tsk salt (eller mer, efter smak)",
      "1 msk smör"
     ],
     "steps": [
      "Häll lite vatten i botten på en kastrull så att det inte bränner fast, tillsätt sedan mjölk och kryddor.",
-     "Värm till strax före kokpunkten, 80–85 °C.",
-     "Vispa under tiden ihop ägg, 1 tsk salt och crème fraiche i en skål. (Det går att använda vispgrädde och tillsätta 1 tsk ättika.)",
+     "Värm till strax under kokpunkten, 80–85 °C.",
+     "Vispa under tiden ihop ägg, 1 tsk salt och crème fraiche/gräddfil i en skål. (Det går att använda vispgrädde och tillsätta 1 tsk ättika i stället för syrad grädde.)",
      "När mjölken är varm, ta kastrullen från plattan och häll i ägg- och gräddblandningen.",
      "Ställ tillbaka kastrullen på plattan och fortsätt värma tills mjölken skär sig och vasslen skiljer ut sig. Det går fort när temperaturen når 85 °C.",
      "Ta kastrullen från plattan och vänta cirka 5 minuter.",
@@ -823,9 +823,9 @@
     ]
    },
    "sv": {
-    "title": "Skrubbas sentimentala lettiska bladsallad",
+    "title": "Skrubbas sentimentala lettiska sallad",
     "credit": "Laine Lasmane Wikmark, Täby",
-    "intro": "Laine Lasmane Wikmark bor i Täby, men hennes familjs rötter finns både i Apriķi socken i Kurland, på landsbygden kring Sigulda och i Ukraina. Receptet Laine skickat in är mycket kort och enkelt att göra, men det har en lång och vacker historia: ”På 1960-talet tillbringade jag och mina systrar somrarna på det lettiska barnlägret i Skrubba, strax söder om Stockholm. Vi var en stor skara barn – som jag minns det omkring hundra. I köket regerade fru Šmitmanis och fru Ķesteris tillsammans med ungdomar som hjälpte till. Vi flickor var särskilt förtjusta i medhjälparna Vija, Dzintra och Astra. Hos dem kunde vi lätta våra hjärtan när det behövdes. På bordet stod nästan varje dag den här mycket enkla och goda salladen som tillbehör. Tiden gick, och på 1970-talet var jag själv medhjälpare på ett lettiskt barnläger – i Ladvik nära Vaxholm. Kökets ”drottning” var fru Sausiņš, och jag lärde mig att göra salladen. Långt senare gjorde jag den enkla salladen till min egen familj och döpte den till ”den sentimentala salladen”. Men Skrubbas kära medhjälpare kallar den fortfarande ”den lettiska salladen”!”",
+    "intro": "Laine Lasmane Wikmark bor i Täby, men hennes familjs rötter finns både i Apriķi socken i Kurland, på landsbygden kring Sigulda och i Ukraina. Receptet Laine skickat in är mycket kort och enkelt att göra, men det har en lång och vacker historia: ”På 1960-talet tillbringade jag och mina systrar somrarna på det lettiska barnkollot i Skrubba, strax söder om Stockholm. Vi var en stor skara barn – som jag minns det omkring hundra. I köket regerade fru Šmitmanis och fru Ķesteris tillsammans med ungdomar som hjälpte till. Vi flickor var särskilt förtjusta i medhjälparna Vija, Dzintra och Astra. Hos dem kunde vi lätta våra hjärtan när det behövdes. Nästan varje dag stod den här mycket enkla och goda salladen på bordet som tillbehör. Tiden gick, och på 1970-talet var jag själv medhjälpare på lettiska kollot i Ladvik nära Vaxholm. Kökets ”drottning” var fru Sausiņš, och jag lärde mig att göra salladen. Långt senare gjorde jag den enkla salladen till min egen familj och döpte den till ”den sentimentala salladen”. Men Skrubbas kära medhjälpare kallar den fortfarande ”den lettiska salladen”!”",
     "head": "Ingredienser",
     "ingredients": [
      "bladsallad",
@@ -839,7 +839,7 @@
      "Blanda allt i en stor skål!"
     ],
     "tips": [
-     "Laines tips: Sallad, dill och gräddfil är obligatoriskt. Den som vill blandar i tunt skivad gurka och salladslök."
+     "Laines tips: Sallad, dill, gräddfil och salt är obligatoriskt. Den som vill blandar i tunt skivad gurka och salladslök."
     ]
    },
    "minutes": 10,
@@ -892,9 +892,9 @@
     ]
    },
    "sv": {
-    "title": "Benitas knapriga kotlett med potatis och surkål",
+    "title": "Benitas knapriga fläskkotlett med potatis och surkål",
     "credit": "Laila Strunke, Stockholm",
-    "intro": "Den här och andra rätter som hennes mamma Benita lagade minns Laila Strunke från Stockholm: ”Mammas mat var god, men hon använde inga recept. Hon lagade på minne och smak.” Benita växte upp i Ventspils; hennes föräldrar kom från Alsunga och Jūrkalne. Kanske är det just i Kurland som ordet ”kraupštīgs” – knaprig – har sitt ursprung?",
+    "intro": "Den här och andra rätter som hennes mamma Benita lagade minns Laila Strunke från Stockholm: ”Mammas mat var god, men hon använde inga recept. Hon lagade efter minne och smak.” Benita växte upp i Ventspils; hennes föräldrar kom från Alsunga och Jūrkalne. Kanske är det just i Kurland som ordet ”kraupštīgs” – knaprig – har sitt ursprung?",
     "head": "Ingredienser (mängderna anpassas efter antalet gäster)",
     "ingredients": [
      "benfria fläskkotletter",
@@ -910,7 +910,7 @@
      "Smält smör i en stekpanna, tillsätt lite olja och hetta upp. Stek kotletterna i den heta pannan på båda sidor tills de är gyllenbruna och paneringen knaprig."
     ],
     "tips": [
-     "Servera med kokt mjölig potatis eller säsongens färskpotatis. Beroende på årstid väljs som tillbehör antingen stuvad surkål med lite socker eller en kall kålsallad, som görs genom att blanda färsk kål och surkål med gräddfil, kummin, salt, svartpeppar och en nypa socker.",
+     "Servera med kokt mjölig potatis eller säsongens färskpotatis. Beroende på årstid väljs som tillbehör antingen stuvad surkål med lite socker eller en kall kålsallad, som görs genom att blanda färsk vitkål och surkål med gräddfil, kummin, salt, svartpeppar och en nypa socker.",
      "Smaklig måltid!"
     ]
    },
@@ -978,7 +978,7 @@
    "sv": {
     "title": "Tiramisu från Bērzgale",
     "credit": "Sofija Ieva Otisone, Sigtuna",
-    "intro": "Receptet har skickats in av Sofija Ieva Otisone från Sigtuna. Hennes mamma kommer från Kurland och pappa från Vidzeme, men tiramisun smakade hon i smyg i Bērzgale i Rēzekne kommun när hon var riktigt liten.\nSofija berättar: ”När mamma väntade mig träffade hon sju andra mammor som också väntade barn i september. Så kom ”ābolēni” till – åtta barn som föddes i september 2014. Vi träffades ofta och är vänner än i dag. När vi var små tillbringade vi några sommardagar tillsammans i Bērzgale i Rēzekne kommun. Vi lekte, badade och lagade mat. En av mammorna hade gjort tiramisu, och när ingen såg råkade jag smaka på den.”\nSedan dess är tiramisu Sofijas favoriträtt. Hon gör den tillsammans med sin mamma, och tiramisun påminner Sofija om Lettland.",
+    "intro": "Receptet har skickats in av Sofija Ieva Otisone från Sigtuna. Hennes mamma kommer från Kurland och pappa från Vidzeme, men tiramisun smakade hon i smyg i Bērzgale i Rēzekne kommun när hon var riktigt liten.\nSofija berättar: ”När mamma väntade mig träffade hon sju andra mammor som också väntade barn i september. Så kom ”ābolēni” (småäpplena) till – åtta barn som föddes i september 2014. Vi träffades ofta och är vänner än i dag. När vi var små tillbringade vi några sommardagar tillsammans i Bērzgale i Rēzekne kommun. Vi lekte, badade och lagade mat. En av mammorna hade gjort tiramisu, och när ingen såg på, råkade jag smaka på den.”\nSedan dess är tiramisu Sofijas favoriträtt. Hon gör den tillsammans med sin mamma, och tiramisun påminner Sofija om Lettland.",
     "head": "Ingredienser till cirka 10 portioner",
     "ingredients": [
      "500 g mascarpone",
@@ -994,7 +994,7 @@
     "steps": [
      "Värm vatten i en kastrull och sätt en skål med äggulor och 50 g socker över kastrullen. Vispa blandningen med elvisp tills sockret löst sig. När äggulorna blivit ljusare, tillsätt 1 tsk vaniljsocker.",
      "Ta skålen från värmen och vispa ner mascarponen.",
-     "Vispa grädden med sockret till ett fast skum i en separat skål.",
+     "Vispa grädden med resten av sockret till ett fast skum i en separat skål.",
      "Vänd ner vispgrädden i mascarponemassan.",
      "Gör i ordning svartvinbärssaften och tillsätt 1 tsk vaniljsocker.",
      "Ta fram en fin glasskål med höga kanter.",
@@ -1095,10 +1095,10 @@
     ]
    },
    "sv": {
-    "title": "Kurländska sklandrausis i Sverige",
+    "title": "Sklandrauši – en kurländsk specialitet i Sverige",
     "credit": "Sanita Heinberga, Järna",
-    "intro": "Bara ett recept fick vi in två gånger – och det var den kurländska sklandrausis! Recepten skickades in av två alldeles särskilda kurländskor i Sverige. Sanita Heinberga, ursprungligen från Ventspils, bor numera i Järna utanför Södertälje och är konditor till yrket. Formgivaren Agnese Blaubārde kommer från Pāvilosta men kallar Stockholm och Lettiska skolan i Stockholm sitt hem. Så här beskriver de sin relation till sklandrausis!\nSanita: ”Som äkta kurländska är det en hederssak för mig att baka sklandrausis – ett sätt att visa respekt för Lettlands historia. Med sin klara färg påminner sklandrausis mig om solen – den förkroppsligar värme, ljus och kärlek till mina rötter. Sklandrausis kallas också dižrausis och žograusis.” Hon påminner om att sklandrausis är EU-registrerad och skyddad som Lettlands nationalrätt med märkningen ”Garanterad traditionell specialitet”.\nAgnese: ”Jag valde det här receptet som en kurländska ute i världen. Alsungas sklandrausis bakades alltid av min oma Ruta. För mig hör de ihop med henne och med hemma. Den smaken vill jag bevara och föra vidare.”",
-    "head": "Ingredienser till cirka 30 sklandrausis",
+    "intro": "Bara ett recept fick vi in två gånger – och det var kurländska sklandrauši, som kan beskrivas som öppna piroger med en fyllning av potatis och morot. Recepten skickades in av två alldeles särskilda kurländskor i Sverige. Sanita Heinberga, ursprungligen från Ventspils, bor numera i Järna utanför Södertälje och är konditor till yrket. Formgivaren Agnese Blaubārde kommer från Pāvilosta men kallar Stockholm och Lettiska skolan i Stockholm sitt hem. Så här beskriver de sin relation till den öppna pirogen sklandrausis!\nSanita: ”Som äkta kurländska är det en hederssak för mig att baka sklandrauši – ett sätt att visa respekt för Lettlands historia. Med sin klara färg påminner sklandrauši mig om solen – den förkroppsligar värme, ljus och kärlek till mina rötter. Sklandrausis kallas också dižrausis och žograusis.” Hon påminner om att sklandrauši är EU-registrerad och skyddad som Lettlands nationalrätt med märkningen ”Garanterad traditionell specialitet”.\nAgnese: ”Jag valde det här receptet som en kurländska ute i världen. Alsungas sklandrauši bakades alltid av min mormor Ruta. För mig hör de ihop med henne och med hemma. Den smaken vill jag bevara och föra vidare.”",
+    "head": "Ingredienser till cirka 30 sklandrauši",
     "ingredients": [
      "§Degbotten:",
      "600 g rågmjöl, medel- eller grovmalet",
@@ -1128,17 +1128,17 @@
      "Tillsätt smör och salt i varmt vatten, sedan mjölet, och blanda.",
      "Kavla ut degen till cirka 2 mm tjocklek.",
      "Stansa ut runda bottnar, 10–15 cm i diameter.",
-     "Vik upp kanterna cirka 2 cm så att det bildas ett ”staket”.",
+     "Vik upp degen cirka 2 cm så att det bildas en kant.",
      "Koka potatisen och mal eller riv den till en jämn massa. Arbeta in smält smör, gräddfil, ägg och salt.",
      "Koka morötterna och mal eller riv dem till en jämn massa. Arbeta in gräddfil, ägg, socker och salt.",
      "Bred först ut potatismassan i bottnarna och därefter morotsmassan ovanpå.",
      "Grädda i ugnen på hög värme, 220–250 °C, i cirka 15–30 minuter, tills degbotten blivit torr.",
-     "Pensla de färdiga sklandrausis med en blandning av gräddfil, ägg och socker.",
+     "Pensla färdiga sklandrauši med en blandning av gräddfil, ägg och socker.",
      "Strö över kanel eller kummin efter önskemål."
     ],
     "tips": [
      {
-      "text": "Hur sklandrausis ska tillagas och vad den ska innehålla är noga fastställt i en EU-förordning.",
+      "text": "Hur sklandrauši ska tillagas och vad den ska innehålla är noga fastställt i en EU-förordning.",
       "href": "https://eur-lex.europa.eu/legal-content/SV/TXT/HTML/?uri=CELEX:52021XC0505(02)"
      }
     ]
@@ -1236,7 +1236,7 @@
    "sv": {
     "title": "Stockholms speķa pīrāgi – lettiska baconpiroger",
     "credit": "Laila Strunke, Stockholm",
-    "intro": "Stockholmaren Laila Strunkes mamma var en enastående kokerska. Kanske är det från henne Laila ärvt matlagningsgenen – men inte recepten. Mamman kunde sina viktiga recept utantill, och med åren och alla flyttar försvann också de många kokböckerna. Så här bakar Laila pīrāgi, med ett recept från santa.lv anpassat till svenska förhållanden.",
+    "intro": "Stockholmaren Laila Strunkes mamma var en enastående kokerska. Kanske är det från henne Laila ärvt matlagningsgenen – men inte recepten. Benita kunde sina viktiga recept utantill, och med åren och alla flyttar försvann också de många kokböckerna. Så här bakar Laila pīrāgi, med ett recept från santa.lv anpassat till svenska förhållanden.",
     "head": "Ingredienser till cirka 40 piroger",
     "ingredients": [
      "2,5 dl mjölk",
@@ -1253,15 +1253,15 @@
     "steps": [
      "Sätt jästen: smula den, tillsätt en tesked socker, lite ljummet vatten eller mjölk och ungefär en matsked mjöl. Rör ihop till en gröt och ställ varmt.",
      "Häll mjölken i en kastrull, lägg i smör, socker och salt och värm under ständig omrörning, så att mjölken inte blir för varm.",
-     "Skulle mjölken ändå koka upp måste den kylas ner, för jästen får inte komma i het mjölk.",
+     "Skulle mjölken ändå koka upp måste den kylas ner, för jästen får inte blandas i het mjölk.",
      "När smöret smält, ta kastrullen från värmen, häll över i en stor bunke och sikta ner mjöl. Rör med träslev tills degen fått konsistensen av tjock grädde.",
-     "Under tiden har jästen jäst upp – rör ner även den och fortsätt sikta ner mjöl och röra.",
-     "När degen blivit tillräckligt fast, fortsätt knåda för hand – så länge att degen är slät, blank och släpper både från händerna och från bunken. Det ska knådas ordentligt – med handflatan, med knytnäven och genom att slå degen i bunken.",
+     "Under tiden har jästblandningen jäst upp – rör ner även den och fortsätt sikta ner mjöl och röra om.",
+     "När degen blivit tillräckligt fast, fortsätt att knåda för hand – tills degen är slät, blank och släpper både från händerna och från bunken. Det ska knådas ordentligt – med handflatan, med knytnäven och genom att slå degen i bunken.",
      "När degen är färdigknådad, strö över lite mjöl, täck med en duk och ställ varmt att jäsa. Degen är klar när den dubblat sin volym!",
      "Gör fyllningen medan degen jäser: finhacka kött och lök. Fräs först lökbitarna i lite fett tills de är gyllene och genomskinliga, tillsätt sedan köttet och fräs bara lite – så att bitarna inte längre klibbar ihop. Tillsätt lite peppar och salt.",
-     "Forma pirogerna. Ta en bit deg, kavla eller tryck ut den tunt, lägg fyllning i mitten, vik över den andra deghalvan och tryck ut pirogen med ett glas. Nyp ihop kanterna ordentligt med fingrarna och vik in skarven under pirogen – så att den ligger mot plåten. Se till att degen inte blir för tjock!",
-     "Vispa upp ägget och pensla pirogerna så att de blir brunare och blankare.",
-     "Sätt genast in i ugnen, så att de inte fortsätter jäsa och öppnar sig! Grädda i övre delen av ugnen på ganska hög värme – 250 °C i 7–8 minuter."
+     "Forma pirogerna. Ta en bit deg, kavla eller tryck ut den tunt, lägg fyllning i mitten, vik över den andra deghalvan och tryck ut pirogen med ett glas. Nyp ihop kanterna ordentligt med fingrarna och vik in skarven under pirogen – skarven ska ligga mot plåten. Se till att degen inte blir för tjock!",
+     "Vispa upp ägget och pensla pirogerna så blir de brunare och blankare.",
+     "Sätt genast in i ugnen, så att de inte fortsätter att jäsa och öppnar sig! Grädda i övre delen av ugnen på ganska hög värme – 250 °C i 7–8 minuter."
     ],
     "tips": [
      "Lailas tips: Degen passar också till långpannekakor och bullar."
@@ -1333,7 +1333,7 @@
    "sv": {
     "title": "Ķūķis – lettisk korngrynsgryta",
     "credit": "Māra Krēsliņa, Stockholm",
-    "intro": "Māra Krēsliņas recept på ķūķis kommer ur H. Birziņas kokbok från 1936, som Māras syster Zuze en gång kopierade på biblioteket vid Lettiska gymnasiet i Münster. Māra har anpassat receptet och även gjort en vegetarisk variant. Māras ķūķis är berömd – i ett avsnitt av programmet ”Globālais latvietis” erkänner folkloristen Austris Grasis att han fått receptet på sin utmärkta ķūķis via sms från Māra Krēsliņa, på väg med båten från Stockholm till Riga. Han har alltid gjort ķūķis på nyårsafton – in i ugnen i 4 timmar, och vid midnatt är den klar!",
+    "intro": "Māra Krēsliņas recept på ķūķis kommer ur H. Birziņas kokbok från 1936, som Māras syster Zuze en gång kopierade på biblioteket vid Lettiska gymnasiet i Münster. Māra har anpassat receptet och även gjort en vegetarisk variant. Māras ķūķis är berömd – i ett avsnitt av programmet ”Globālais latvietis” (Den globale letten) erkänner folkloristen Austris Grasis att han fått receptet på sin utmärkta ķūķis via sms från Māra Krēsliņa, när han var på väg med båten från Stockholm till Riga. Han har alltid gjort ķūķis på nyårsafton – in i ugnen i 4 timmar, och vid midnatt är den klar!",
     "head": "Ingredienser till cirka 6 portioner",
     "ingredients": [
      "300 g hela korngryn",
@@ -1430,10 +1430,10 @@
     ]
    },
    "sv": {
-    "title": "Sklandrausis från Alsunga",
+    "title": "Sklandrauši från Alsunga",
     "credit": "Agnese Blaubārde, Stockholm",
-    "intro": "Formgivaren Agnese Blaubārde kommer från Pāvilosta men kallar Stockholm och Lettiska skolan i Stockholm sitt hem.\nAgnese berättar vad sklandrausis betyder för henne: ”Jag valde det här receptet som en kurländska ute i världen. Alsungas sklandrausis bakades alltid av min oma Ruta. För mig hör de ihop med henne och med hemma. Den smaken vill jag bevara och föra vidare.”",
-    "head": "Ingredienser till cirka 20 sklandrausis",
+    "intro": "Formgivaren Agnese Blaubārde kommer från Pāvilosta men kallar Stockholm och Lettiska skolan i Stockholm sitt hem.\nAgnese berättar vad sklandrauši betyder för henne: ”Jag valde det här receptet som en kurländska ute i världen. Alsungas sklandrauši bakades alltid av min mormor Ruta. För mig hör de ihop med henne och med hemma. Den smaken vill jag bevara och föra vidare.”",
+    "head": "Ingredienser till cirka 20 sklandrauši",
     "ingredients": [
      "§Deg:",
      "500 g grovt rågmjöl",
@@ -1443,7 +1443,7 @@
      "rågmjöl till utbakning",
      "§Potatisfyllning:",
      "1 kg kokt, skalad och mosad potatis",
-     "150 g kvarg av helmjölk",
+     "150 g färskost av helmjölk (gammaldags mjölk)",
      "200 ml gräddfil",
      "100 g smält smör",
      "3 ägg",
@@ -1463,9 +1463,9 @@
     "steps": [
      "Gör degen. Blanda mjöl, salt och ister eller smör. Häll i vattnet lite i taget och knåda tills degen är fast och kompakt. Häll inte i allt vatten på en gång – det kan bli för mycket.",
      "Forma bottnarna. Rulla degen till en korv på mjölad arbetsbänk och skär den i cirka 2 cm tjocka skivor. Kavla ut varje skiva till en tunnare rund platta. Vik upp kanterna med fingrarna så att det blir en liten korg. Lägg dem på en plåt.",
-     "Blanda potatisfyllningen. Tillsätt kvarg, gräddfil, smör, ägg, salt och kummin till potatisen. Rör till en jämn massa.",
+     "Blanda potatisfyllningen. Tillsätt färskost, gräddfil, smör, ägg, salt och kummin till potatisen. Rör till en jämn massa.",
      "Blanda morotsfyllningen. Tillsätt smör, vispgrädde, ägg och socker till morötterna. Rör till ett tjockt mos.",
-     "Fyll sklandrausis. Lägg först potatisfyllningen i varje korg och jämna till. Lägg rikligt med morotsfyllning ovanpå. Strö över kummin.",
+     "Fyll dina sklandrauši. Lägg först potatisfyllningen i varje korg och jämna till. Lägg rikligt med morotsfyllning ovanpå. Strö över kummin.",
      "Grädda. Sätt in i ugnen förvärmd till 200 °C och grädda i cirka 40 minuter.",
      "Lägg på toppingen (om du vill). Lägg en matsked gräddfil på varje färdig sklandrausis, jämna till och strö över socker."
     ],
